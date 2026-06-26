@@ -1,0 +1,8 @@
+Call: 06
+Scenario: Asking about insurance accepted
+Saved: 2026-06-25T16:22:37
+
+[2026-06-25T16:22:24] Patient: Yes, it's John, could you tell me your office hours?
+[2026-06-25T16:22:34] Agent: You're welcome. Have a great day.
+[2026-06-25T16:22:36] Agent: For thanks, for calling to the point Orthopedics, part of pretty good, AI.
+[2026-06-25T16:22:36] Patient: Oh, actually, I had one more question. Do you accept XYZ insurance?

@@ -1,0 +1,6 @@
+Call: 05
+Scenario: Asking about office hours
+Saved: 2026-06-25T16:22:04
+
+[2026-06-25T16:21:55] Patient: Thank you so much, goodbye.
+[2026-06-25T16:22:04] agent: You're welcome. Take care and goodbye.

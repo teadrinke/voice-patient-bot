@@ -1,0 +1,23 @@
+Call: 07
+Scenario: Asking about clinic location
+Saved: 2026-06-25T16:24:11
+
+[2026-06-25T16:22:59] Agent: We accept most insurance plans at Pivot Point Orthopedics. I can check your specific insurance details if you'd like. Are you asking about your own insurance or for someone else?
+[2026-06-25T16:23:02] Patient: Actually, I was trying to find out your clinic's address and how to get there.
+[2026-06-25T16:23:04] Agent: For.
+[2026-06-25T16:23:15] Agent: This is Pivot Point Orthopedics.
+[2026-06-25T16:23:18] Patient: Okay, and what's your address?
+[2026-06-25T16:23:21] Agent: Our clinic address is 1 2 3 4 recovery Way Suite 200 Austin would you like more details about our services or hours?
+[2026-06-25T16:23:22] Patient: Okay, and how do I get there from my current location?
+[2026-06-25T16:23:30] Agent: Our Clinic is called Pivot Point Orthopedics, the address is 1 123. 470 Way Suite 200 Austin
+[2026-06-25T16:23:33] Patient: Yes, I heard the address, but I need directions on how to get there.
+[2026-06-25T16:23:37] Agent: I can't provide directions but our Clinic is in the recovery Plaza. Medical Building at 1234 recovery. Way, Suite, 200 Austin.
+[2026-06-25T16:23:41] Patient: Okay, is there a website or another resource where I can find directions?
+[2026-06-25T16:23:47] Agent: I'm not able to provide directions but the clinic is in the recovery Plaza. Medical Building.
+[2026-06-25T16:23:50] Patient: Okay, can you give me a phone number for the clinic so I can call someone for directions?
+[2026-06-25T16:23:59] Agent: I don't have a website link to share but you can search for Pivot Point Orthopedics, 1 2 3, 4 recovery Way Suite, 200 Austin in your preferred knaps app for directions,
+[2026-06-25T16:24:01] Agent: I'm sorry, but I can't provide a phone number for the clinic.
+[2026-06-25T16:24:01] Patient: Thank you so much, goodbye.
+[2026-06-25T16:24:04] Patient: Thank you so much, goodbye.
+[2026-06-25T16:24:09] agent: You're welcome.
+[2026-06-25T16:24:11] agent: You're welcome. Have a great day.

@@ -1,0 +1,26 @@
+Call: 01
+Scenario: Simple appointment scheduling
+Saved: 2026-06-25T16:09:30
+
+[2026-06-25T16:06:59] Agent: Thanks for calling Pivot Point Orthopedics. Part of pretty good. AI.
+[2026-06-25T16:07:00] Patient: Hi, I'd like to schedule a new appointment.
+[2026-06-25T16:07:13] Agent: Can you please provide your date of birth?
+[2026-06-25T16:07:15] Patient: It's January 1st, 1985.
+[2026-06-25T16:07:31] Agent: Listen to the clinic, or have you visited us before?
+[2026-06-25T16:07:33] Patient: I haven't visited before.
+[2026-06-25T16:07:48] Agent: Great. I'll set this up as a new patient consultation. Is there anything specific you'd like to discuss at your first visit?
+[2026-06-25T16:07:49] Patient: I'm experiencing some knee pain.
+[2026-06-25T16:07:57] Agent: Thank you for sharing that.
+[2026-06-25T16:07:59] Patient: When can I come in?
+[2026-06-25T16:08:06] Agent: We have openings this week in early next week.
+[2026-06-25T16:08:07] Patient: What are your specific times this week?
+[2026-06-25T16:08:27] Agent: It looks like you already have a new patient consultation both with us.
+[2026-06-25T16:08:31] Patient: I haven't scheduled anything yet.
+[2026-06-25T16:08:41] Agent: It seems there's a system issue showing a booking for you even though you haven't scheduled yet.
+[2026-06-25T16:08:45] Patient: Okay, so what are the actual specific times this week?
+[2026-06-25T16:09:07] Agent: Something's not right. I'm unable to book your appointment directly right now but I'll let our Clinic support team know so they can follow up and get you scheduled as soon as possible.
+[2026-06-25T16:09:10] Patient: Okay, when should I expect to hear from someone?
+[2026-06-25T16:09:18] Agent: Connecting you to a representative.
+[2026-06-25T16:09:20] Patient: Okay, thanks.
+[2026-06-25T16:09:24] Agent: Pretty good. AI test line, goodbye.
+[2026-06-25T16:09:30] Patient: I was supposed to be connected to someone.

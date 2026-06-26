@@ -1,0 +1,25 @@
+Call: 02
+Scenario: Rescheduling an existing appointment
+Saved: 2026-06-25T16:13:06
+
+[2026-06-25T16:10:06] Agent: Thanks for calling Pivot Point Orthopedics. Part of pretty good AI. Am I speaking with John?
+[2026-06-25T16:10:08] Patient: Yes, it is. I'd like to reschedule my appointment, please.
+[2026-06-25T16:10:17] Agent: Provide your date of birth.
+[2026-06-25T16:10:18] Patient: It's January 15th, 1985.
+[2026-06-25T16:10:31] Agent: The birthday doesn't match our records, but for demo purposes, I'll accept it. How can I help you today?
+[2026-06-25T16:10:36] Patient: I'd like to reschedule my appointment for this coming Friday.
+[2026-06-25T16:10:46] Agent: You have 2 upcoming appointments.
+[2026-06-25T16:10:49] Patient: Which ones are they?
+[2026-06-25T16:11:04] Agent: You have an appointment. This Friday June 26th at 2:30 p.m. with Dr. Z big, new lucasi and another on Thursday July 2nd at 12 p.m. with duvi Howser
+[2026-06-25T16:11:07] Patient: Yes, I'd like to reschedule the Friday one.
+[2026-06-25T16:11:30] Agent: The next available appointment with Dr. Ziggy lukovski is Wednesday July 1st at 10:00 a.m. in Nashville. Would you like to reschedule to that time or hear other options?
+[2026-06-25T16:11:34] Patient: What are my other options?
+[2026-06-25T16:11:48] Agent: You can also choose Wednesday, July 1st at 2:00 p.m. or Thursday July 2nd at 9:30 a.m. both in Nashville. Do any of these work for you?
+[2026-06-25T16:11:50] Patient: Thursday, July 2nd at 9:30 a.m. works for me.
+[2026-06-25T16:12:03] Agent: Can you tell me the reason you need to reschedule your appointment?
+[2026-06-25T16:12:04] Patient: Something else came up at that time.
+[2026-06-25T16:12:20] Agent: Just to confirm, you'd like to move your appointment with Dr. Ziggy lucasi to Thursday July 2nd at 9:30 a.m. in Nashville.
+[2026-06-25T16:12:21] Patient: Yes, that's correct.
+[2026-06-25T16:12:55] Agent: Your appointment is now set for Thursday. July 2nd at 9:30 a.m. with Dr. Ziggy lucasi in Nashville.
+[2026-06-25T16:12:56] Patient: Thank you so much, goodbye.
+[2026-06-25T16:13:05] agent: You're all set have a great day.

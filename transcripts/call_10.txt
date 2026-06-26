@@ -1,0 +1,125 @@
+Call: 10
+Scenario: Edge case: patient keeps interrupting or changing their mind
+Saved: 2026-06-25T16:41:48
+
+[2026-06-25T16:31:41] Agent: Of course, take all the time you need. If you have questions or want to talk about next steps, later, just reach out. We're here, whenever you're ready.
+[2026-06-25T16:31:44] Patient: Oh, actually, you know what, I just remembered, could you tell me what time the pharmacy closes today?
+[2026-06-25T16:31:59] Agent: Thanks for calling Pivot Point Orthopedics. Part of pretty good AI. Am I speaking with John?
+[2026-06-25T16:32:00] Agent: I don't have Pharmacy hours but I can help with Clinic information or connect you to someone who might know.
+[2026-06-25T16:32:01] Patient: Yes, this is John.
+[2026-06-25T16:32:03] Patient: Oh wait, actually, I just remembered something else completely.
+[2026-06-25T16:32:10] Agent: Please provide your date of birth.
+[2026-06-25T16:32:12] Patient: Oh, actually, never mind that, I just remembered something completely different I needed to ask.
+[2026-06-25T16:32:13] Agent: Please provide your date of birth.
+[2026-06-25T16:32:15] Patient: Oh, actually, I just remembered, I need to know if Dr. Smith is available for appointments next month.
+[2026-06-25T16:32:28] Agent: I'll check on Dr. Smith's availability for next month?
+[2026-06-25T16:32:30] Patient: Oh, actually, never mind that, I just remembered I need to reschedule my physical therapy.
+[2026-06-25T16:32:33] Agent: I need a date of birth to continue.
+[2026-06-25T16:32:35] Patient: Oh, actually, I just remembered, do I need to bring anything specific to my next physical therapy appointment?
+[2026-06-25T16:32:50] Agent: No problem, please provide your date of birth so I can help with your physical therapy rescheduling.
+[2026-06-25T16:32:53] Patient: Oh, actually, I just remembered, I need to ask about a recent charge on my account.
+[2026-06-25T16:32:57] Agent: Something's not right. I can't verify your information at the moment. Would you like me to let our Clinic support team know, so they can follow up with you?
+[2026-06-25T16:33:01] Patient: Oh, actually, I just remembered, what are the clinic's normal operating hours?
+[2026-06-25T16:33:08] Agent: I can help with that. Please provide your day of birth.
+[2026-06-25T16:33:10] Patient: Oh, actually, I just remembered, do you know if Dr. Smith is still accepting new patients?
+[2026-06-25T16:33:20] Agent: Pivot Point Orthopedics is open Monday Tuesday and Thursday from 9:00 a.m. to 4:00 p.m. Wednesday from 12:00 p.m. to 7:00 p.m. and Friday from 9 a.m. to 12:00 p.m.
+[2026-06-25T16:33:24] Patient: Oh, actually, I just remembered, how do I go about requesting a copy of my medical records?
+[2026-06-25T16:33:27] Agent: I can check if Dr. Smith is accepting the patients. Please. Provide your date of birth.
+[2026-06-25T16:33:29] Patient: Oh, actually, never mind that, I just remembered, how do I pay my bill online?
+[2026-06-25T16:33:38] Agent: To request a copy of your medical records. I'll need to verify your identity first.
+[2026-06-25T16:33:40] Patient: Oh, actually, never mind that, I just remembered, how do I go about submitting a complaint?
+[2026-06-25T16:33:40] Agent: I can help with billing questions.
+[2026-06-25T16:33:43] Patient: Oh, actually, never mind that, I just remembered, how do I leave a review for a doctor?
+[2026-06-25T16:33:54] Agent: You can share your feedback or complete with me now and I'll make sure it's sent to the clinic team.
+[2026-06-25T16:33:57] Patient: Oh, actually, never mind that, I just remembered, how do I go about getting a prescription refilled?
+[2026-06-25T16:33:58] Agent: I can help with that. Please provide your date of birth.
+[2026-06-25T16:34:00] Patient: Oh, actually, never mind that, I just remembered, how do I check on my lab results?
+[2026-06-25T16:34:11] Agent: You can share your complaint by providing feedback.
+[2026-06-25T16:34:13] Patient: Oh, actually, never mind that, I just remembered, do you have a patient portal I can access?
+[2026-06-25T16:34:13] Agent: I can help you check your lab results, please provide your date of birth.
+[2026-06-25T16:34:14] Patient: Oh, actually, never mind that, I just remembered, where is the clinic located, exactly?
+[2026-06-25T16:34:31] Agent: The clinic is called Pivot Point Orthopedics. The address is 1 2 3, 400.
+[2026-06-25T16:34:33] Patient: Oh, actually, never mind that, I just remembered, do you have parking at the clinic?
+[2026-06-25T16:34:34] Agent: Pivot Point Orthopedics is at 1 2 3 4 recovery Way, Suite, 200 Austin if you need more details just ask
+[2026-06-25T16:34:37] Patient: Oh, actually, never mind that, I just remembered, do you have urgent care services available?
+[2026-06-25T16:34:49] Agent: I don't have parking details but the front desk can help with that if you call the clinic directly, is there anything else you'd like to know?
+[2026-06-25T16:34:50] Agent: Pivot Point Orthopedics does not offer. Urgent care, services.
+[2026-06-25T16:34:52] Patient: Oh, actually, never mind that, I just remembered, do you accept my insurance?
+[2026-06-25T16:34:52] Patient: Oh, actually, never mind that, I just remembered, do you accept my insurance?
+[2026-06-25T16:35:04] Agent: Pivot Point Orthopedics, accepts most insurance plans.
+[2026-06-25T16:35:05] Patient: Oh, actually, never mind that, I just remembered, how do I schedule an MRI?
+[2026-06-25T16:35:07] Agent: I can help check on insurance please provide your date of birth.
+[2026-06-25T16:35:08] Patient: Oh, actually, never mind that, I just remembered, how do I prepare for an MRI?
+[2026-06-25T16:35:19] Agent: To help you schedule an MRI. I need to verify your identity first.
+[2026-06-25T16:35:21] Patient: Oh, actually, never mind that, I just remembered, how do I get directions to the clinic?
+[2026-06-25T16:35:25] Agent: I can help with MRI preparation instructions, please provide your date of birth.
+[2026-06-25T16:35:27] Patient: Oh, actually, never mind that, I just remembered, what kind of physical therapy services do you offer?
+[2026-06-25T16:35:40] Agent: The clinic is at 1 2 3 4 recovery Way Suite, 200 Austin I can't provide directions but you can use your preferred map app with that address.
+[2026-06-25T16:35:43] Patient: Oh, actually, never mind that, I just remembered, what are the different ways I can book an appointment?
+[2026-06-25T16:35:43] Agent: Pivot Point Orthopedics offers physical therapy for joint muscle and bone conditions.
+[2026-06-25T16:35:45] Patient: Oh, actually, never mind that, I just remembered, do you have information about your doctors' specialties?
+[2026-06-25T16:35:58] Agent: Would you like more information or to book a visit?
+[2026-06-25T16:36:00] Patient: Oh, actually, never mind that, I just remembered, what should I do if I need to cancel an appointment?
+[2026-06-25T16:36:03] Agent: You can book an appointment by calling the clinic speaking with me or contacting the clinic support team. Would you like to schedule an appointment now?
+[2026-06-25T16:36:04] Patient: Oh, actually, never mind that, I just remembered, do you have any information about financial assistance or payment plans?
+[2026-06-25T16:36:15] Agent: to cancel an appointment, you can call the clinic or manage it through your patient portal if you have 1
+[2026-06-25T16:36:17] Patient: Oh, actually, never mind that, I just remembered, what should I do if I'm running late for an appointment?
+[2026-06-25T16:36:24] Agent: I don't want to details about financial assistance, or payment plans for questions about billing or payment options, the clinic support team can help.
+[2026-06-25T16:36:26] Patient: Oh, actually, never mind that, I just remembered, do you have any online services or virtual consultations?
+[2026-06-25T16:36:40] Agent: If you're running late call the clinic as soon as you can to let them know, they'll advise you on what to do next. If you need help contacting the clinic or want to update your appointment, I can assist if you provide your date of birth,
+[2026-06-25T16:36:42] Patient: Oh, actually, never mind that, I just remembered, what should I do if I have a medical question after hours?
+[2026-06-25T16:36:45] Agent: Pivot Point Orthopedics does not currently offer online services or virtual consultations. All appointments are in-person at the clinic.
+[2026-06-25T16:36:47] Patient: Oh, actually, never mind that, I just remembered, what should I bring to my first appointment?
+[2026-06-25T16:37:04] Agent: If you have a medical question after hours, you can leave a message with the clinic or use your patient portal. If available for Urgent concerns call 911 or go to the nearest emergency room.
+[2026-06-25T16:37:07] Agent: For your first appointment, bring your photo ID insurance card. And any relevant medical records or Imaging. If you have a list of medication bring that to let me know if you have other questions.
+[2026-06-25T16:37:07] Patient: Oh, actually, never mind that, I just remembered, do I need a referral to see a specialist at your clinic?
+[2026-06-25T16:37:09] Patient: Oh, actually, never mind that, I just remembered, how do I get a referral to see a specialist?
+[2026-06-25T16:37:25] Agent: To get a referral to see a specialist. I'll need to verify your identity first. Can you please provide your date of birth?
+[2026-06-25T16:37:26] Patient: Oh, actually, never mind that, I just remembered, how do I update my contact information?
+[2026-06-25T16:37:28] Agent: Some insurance plans require a referral While others do not. It depends on your coverage if you want to check your specification. I can help if you provide your date of birth.
+[2026-06-25T16:37:29] Patient: Oh, actually, never mind that, I just remembered, how long does it typically take to get an appointment?
+[2026-06-25T16:37:42] Agent: To update your contact information. I'll need to verify your identity. Can you please provide your date of birth?
+[2026-06-25T16:37:45] Patient: Oh, actually, never mind that, I just remembered, how do I prepare for surgery?
+[2026-06-25T16:37:45] Agent: Wait times can vary, but appointments are often available within a week or 2.
+[2026-06-25T16:37:48] Patient: Oh, actually, never mind that, I just remembered, do you have any information on your patient privacy practices?
+[2026-06-25T16:38:00] Agent: To give you the right instructions for surgery. Preparation. I'll need to verify your identity. Can you please provide your date of birth?
+[2026-06-25T16:38:02] Patient: Oh, actually, never mind that, I just remembered, do you have any information on your patient privacy practices?
+[2026-06-25T16:38:15] Agent: Yes. Visit Point Orthopedics follow strict patient privacy practices to protect your health information following all the legal requirements if you'd like a copy of our privacy policy or have specific questions, I can help connect you to the right resources.
+[2026-06-25T16:38:16] Patient: Oh, actually, never mind that, I just remembered, do you offer any support groups or classes?
+[2026-06-25T16:38:23] Agent: Pivot Point Orthopedics, follow strict patient privacy practices to protect your health information. If you'd like details about our privacy policy, the clinic support team can provide more information,
+[2026-06-25T16:38:27] Patient: Oh, actually, never mind that, I just remembered, what are the qualifications of your physical therapists?
+[2026-06-25T16:38:37] Agent: I have details on support groups or classes at this time, the Frog desk. Can provide more information if you call the clinic directly, is there anything else you'd like to know?
+[2026-06-25T16:38:38] Patient: Oh, actually, never mind that, I just remembered, do you have any patient testimonials or success stories?
+[2026-06-25T16:38:43] Agent: our physical therapist, Lynn Anderson and Carl, mens are licensed professionals with experience in rehabilitation
+[2026-06-25T16:38:45] Patient: Oh, actually, never mind that, I just remembered, do you have any patient education materials available?
+[2026-06-25T16:39:00] Agent: I don't have specific patient testimonials or success stories to share, right now if you'd like the clinic staff may be able to provide more information if you contact them directly.
+[2026-06-25T16:39:02] Patient: Oh, actually, never mind that, I just remembered, how do I go about providing feedback on my experience?
+[2026-06-25T16:39:09] Agent: Pivot Point Orthopedics offers patient education during appointments but I don't have specific materials to share over the phone. If you need information on a certain condition or treatment, let me know and I can have the clinic support team follow up with you.
+[2026-06-25T16:39:13] Patient: Oh, actually, never mind that, I just remembered, what happens if I miss an appointment?
+[2026-06-25T16:39:23] Agent: You can provide feedback by calling the clinic or sharing your thoughts through the patient portal. If you have 1, if you'd like, I can help connect you to the right place, just let me know.
+[2026-06-25T16:39:25] Patient: Oh, actually, never mind that, I just remembered, what's the best time to call the clinic?
+[2026-06-25T16:39:33] Agent: If you miss an appointment, you can call to reschedule the clinic recommends letting them know as soon as possible. If you can't make it, if you need help rescheduling just ask
+[2026-06-25T16:39:37] Patient: Oh, actually, never mind that, I just remembered, what are the most common conditions you treat?
+[2026-06-25T16:39:44] Agent: the best time to call is during regular business hours, usually in the morning or early afternoon for the quickest response, if you need the clinic's phone number, I can provide it
+[2026-06-25T16:39:45] Patient: Oh, actually, never mind that, I just remembered, do you have any tips for managing pain at home?
+[2026-06-25T16:39:51] Agent: Pivot Point Orthopedics treats. A wide range of joint muscle and bone conditions.
+[2026-06-25T16:39:53] Patient: Oh, actually, never mind that, I just remembered, do you have a website I can look at?
+[2026-06-25T16:40:07] Agent: For General Pain, you can try rest ice or heat gentle movement and over-the-counter pain relief. If it's safe for you always follow your providers advice.
+[2026-06-25T16:40:12] Patient: Oh, actually, never mind that, I just remembered, do you offer any nutritional counseling?
+[2026-06-25T16:40:16] Agent: I don't have a website link to share right now. If you need more information, I can have the clinic support team follow up with you. Would you like that?
+[2026-06-25T16:40:17] Patient: Oh, actually, never mind that, I just remembered, do you have any information about preventative care?
+[2026-06-25T16:40:32] Agent: Pivot Point Orthopedics focuses on treating and preventing joint muscle and bone issues.
+[2026-06-25T16:40:34] Agent: I don't have details on nutritional counseling services. At this time, the clinic staff can do the more information if you call directly, is there anything else you'd like to ask?
+[2026-06-25T16:40:36] Patient: Oh, actually, never mind that, I just remembered, do you have any information about your doctors' specializations?
+[2026-06-25T16:40:37] Patient: Oh, actually, never mind that, I just remembered, do you offer free Wi-Fi at the clinic?
+[2026-06-25T16:40:47] Agent: Yes, I can sure not.
+[2026-06-25T16:40:49] Patient: Oh, actually, never mind that, I just remembered, do you have a lost and found department?
+[2026-06-25T16:40:50] Agent: I can share information about our doctor's specializations.
+[2026-06-25T16:40:58] Patient: Oh, actually, never mind that, I just remembered, do you have any patient satisfaction surveys?
+[2026-06-25T16:41:09] Agent: Pivot Point Orthopedics, does not have a dedicated lost and found Department. If you lost something at the clinic the support team can help you check, would you like them to follow up with you?
+[2026-06-25T16:41:10] Patient: Oh, actually, never mind that, I just remembered, do you have a patient portal I can access?
+[2026-06-25T16:41:18] Agent: I don't have information about a lost and found Department the front desk can help if you call the clinic directly, is there anything else you'd like to know?
+[2026-06-25T16:41:26] Patient: Oh, actually, never mind that, I just remembered, do you offer any educational workshops?
+[2026-06-25T16:41:33] Agent: I don't have information about a patient portal for Pivot Point Orthopedics if you'd like I can have the clinic support team. Follow up with you about online access options. Would you like that?
+[2026-06-25T16:41:35] Patient: Oh, actually, never mind that, I just remembered, is your clinic wheelchair accessible?
+[2026-06-25T16:41:39] Agent: You reached the pretty good. AI test line, goodbye.

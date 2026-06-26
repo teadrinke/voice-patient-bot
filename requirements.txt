@@ -1,0 +1,7 @@
+twilio
+flask
+pyngrok
+requests
+python-dotenv
+google-genai
+rich

@@ -1,0 +1,16 @@
+Call: 08
+Scenario: Edge case: patient is angry and impatient
+Saved: 2026-06-25T16:26:07
+
+[2026-06-25T16:24:45] Agent: Thanks for calling Pivot Point Orthopedics. Part of pretty good AI. Am I speaking with John?
+[2026-06-25T16:24:48] Patient: Yeah, it's John. Can you just help me already?
+[2026-06-25T16:24:57] Agent: Please provide your date of birth.
+[2026-06-25T16:24:59] Patient: Another question?
+[2026-06-25T16:25:10] Agent: I need your date of birth before we continue. Could you share that with me?
+[2026-06-25T16:25:15] Patient: This is ridiculous, just help me already!
+[2026-06-25T16:25:29] Agent: Something's not right. I can't verify your information at the moment. Would you like me to let our klitik support team know? So they can follow up with you?
+[2026-06-25T16:25:31] Patient: No! I need help *now*, not later from some 'klitik' team!
+[2026-06-25T16:25:48] Agent: I can connect you to our patient support team. However, I'm a pretty good Ai and can do many of the things that operator can do. You want to give me a try?
+[2026-06-25T16:25:50] Patient: No! Just connect me to someone real!
+[2026-06-25T16:25:57] Agent: Connecting you to a representative, please wait.
+[2026-06-25T16:25:58] Patient: Finally! Just make it quick!
